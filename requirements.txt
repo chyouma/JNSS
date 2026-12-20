@@ -1,0 +1,15 @@
+# Website (website/)
+nicegui>=4.1
+starlette
+bcrypt>=5.0
+python-dotenv>=1.2
+
+# Database (website/, rpi_kode/)
+psycopg[binary]>=3.3
+psycopg-pool
+
+# MQTT bridge on the Pi (rpi_kode/)
+paho-mqtt>=2.0
+
+# Plotting scripts (Detection/)
+matplotlib
