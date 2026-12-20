@@ -5,7 +5,7 @@ originally created by [chyouma](https://github.com/chyouma), [Terasi](https://gi
 
 # JNSS
 
-GNSS jamming and spoofing detection on an ESP32. The ESP32 reads GPS data
+GNSS jamming detection on an ESP32. The ESP32 reads GPS data
 and monitors signal quality (AGC and carrier-to-noise values), flags
 suspected jamming, and sends the results over MQTT to a Raspberry Pi. The Pi
 stores them in a PostgreSQL database, and a web dashboard shows the tracks
