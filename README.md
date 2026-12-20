@@ -1,6 +1,6 @@
 JNSS is a public release of [ESP32_GNSS](https://github.com/chyouma/ESP32_GNSS),
 originally created by [chyouma](https://github.com/chyouma), [Terasi](https://github.com/Terasine), [hipporippo](https://github.com/Hipporippo) and
-[Cupez94](https://github.com/Cupez94). Their work is licensed under the
+[Cupez94](https://github.com/Cupez94). The work is licensed under the
 [MIT License](LICENSE).
 
 # JNSS
